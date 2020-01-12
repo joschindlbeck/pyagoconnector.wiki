@@ -40,4 +40,4 @@ etc...
 `python.exe ago_monitor.py`
 
 Opens a (very) simple (flickering) monitor that shows received PGNs from AGOpenGPS
-![](https://github.com/joschindlbeck/pyagoconnector/blob/master/wiki/monitor2.PNG)
+![](https://github.com/joschindlbeck/pyagoconnector/blob/master/wiki/monitor2.png)
