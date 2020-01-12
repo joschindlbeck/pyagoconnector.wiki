@@ -35,3 +35,9 @@ Starts the connector and received data is periodically printed to the console
 `((127, 252), {})`
 
 etc...
+
+### Via Monitor
+`python.exe ago_monitor.py`
+
+Opens a (very) simple (flickering) monitor that shows received PGNs from AGOpenGPS
+![](https://github.com/joschindlbeck/pyagoconnector/blob/master/wiki/monitor.PNG)
