@@ -41,3 +41,7 @@ etc...
 
 Opens a (very) simple (flickering) monitor that shows received PGNs from AGOpenGPS
 ![](https://github.com/joschindlbeck/pyagoconnector/blob/master/wiki/monitor2.png)
+
+## Seetings in pgn_definition.json
+In the pgn_definition json you define the PGNS the connector is listening to in the following format:
+![](https://github.com/joschindlbeck/pyagoconnector/blob/master/wiki/json.png)
